@@ -1,4 +1,4 @@
-# PyCamp CZ 25 Beta
+# PyCamp CZ 27 rc
 
 See [pycamp.cz](https://pycamp.cz/) for details about the event.
 

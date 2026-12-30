@@ -2,7 +2,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for considering sharing a transport to/from PyCamp CZ 25 Beta.
+        Thanks for considering sharing a transport to/from PyCamp CZ 27 rc.
   - type: dropdown
     id: type
     attributes:

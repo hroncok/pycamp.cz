@@ -2,7 +2,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for considering an active participation on PyCamp CZ 25 Beta.
+        Thanks for considering an active participation on PyCamp CZ 27 rc.
         
         You can fill in the form in English, Czech or Slovak.
         We recommend using the same language you plan to use at PyCamp CZ.
@@ -10,7 +10,7 @@ body:
     id: summary
     attributes:
       label: Summary
-      description: "Briefly describe the content you'd like to share on PyCamp CZ 25"
+      description: "Briefly describe the content you'd like to share on PyCamp CZ 27 rc"
     validations:
       required: true
   - type: textarea
