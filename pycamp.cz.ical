@@ -3,12 +3,12 @@ VERSION:2.0
 X-WR-CALNAME:PyCamp CZ
 X-WR-CALDESC:Upcoming PyCamp CZ related events
 BEGIN:VEVENT
-UID:info@pycamp.cz
+UID:2027@pycamp.cz
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270927
 SUMMARY:PyCamp CZ 27 rc
 URL:https://pycamp.cz/
-DESCRIPTION:Organized entirely by volunteers from the Czech Python community\, organizers of PyCon CZ\, Pyvo meetups and Python Pizza Brno\, we bring the Python Community together for the beta version of a Python barcamp\, at a better place than a camp. This is a smaller event than PyCon CZ\, we anticipate up to 100 participants.\n\nSave the date. More info will follow in 2027.\n\nhttps://pycamp.cz/
+DESCRIPTION:Organized entirely by volunteers from the Czech Python community\, organizers of PyCon CZ\, Pyvo meetups and Python Pizza\, we bring the Python Community together for the beta version of a Python barcamp\, at a better place than a camp. This is a smaller event than PyCon CZ\, we anticipate up to 100 participants.\n\nSave the date. More info will follow in 2027.\n\nhttps://pycamp.cz/
 LOCATION:Třeštice 32\, 58856 Třeštice\, Česko
 END:VEVENT
 END:VCALENDAR
